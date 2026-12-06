@@ -1,0 +1,554 @@
+{
+ "user": "andcrepoli97",
+ "generated_at": "2026-12-06T12:26:38+00:00",
+ "lists": {
+  "video_generator": {
+   "found": true,
+   "name": "Video generator",
+   "url": "https://github.com/stars/andcrepoli97/lists/video-generator",
+   "count": 5,
+   "repos": [
+    {
+     "repo": "xikhar/pixelcore",
+     "url": "https://github.com/xikhar/pixelcore",
+     "description": "An Agent Skill for making pixel art games and animations",
+     "stars": 576,
+     "language": "JavaScript",
+     "license": "MIT",
+     "topics": [],
+     "last_push": "2026-12-05T21:00:14Z",
+     "archived": false,
+     "starred_at": "2026-12-06T12:17:58Z"
+    },
+    {
+     "repo": "xikhar/papercraft",
+     "url": "https://github.com/xikhar/papercraft",
+     "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+     "stars": 3288,
+     "language": "JavaScript",
+     "license": "MIT",
+     "topics": [],
+     "last_push": "2026-11-28T00:04:30Z",
+     "archived": false,
+     "starred_at": "2026-12-06T12:17:28Z"
+    },
+    {
+     "repo": "yikart/AiToEarn",
+     "url": "https://github.com/yikart/AiToEarn",
+     "description": "Let's use AI to Earn!",
+     "stars": 29082,
+     "language": "TypeScript",
+     "license": "MIT",
+     "topics": [
+      "auto-publish",
+      "douyin",
+      "electron-app",
+      "electron-react",
+      "kuaishou",
+      "tool",
+      "xiaohongshu",
+      "kwai"
+     ],
+     "last_push": "2026-12-04T08:54:19Z",
+     "archived": false,
+     "starred_at": "2026-05-30T11:05:42Z"
+    },
+    {
+     "repo": "HKUDS/ViMax",
+     "url": "https://github.com/HKUDS/ViMax",
+     "description": "\"ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)\"",
+     "stars": 13122,
+     "language": "Python",
+     "license": "MIT",
+     "topics": [
+      "agentic-aigc",
+      "video-generation"
+     ],
+     "last_push": "2026-11-27T15:05:01Z",
+     "archived": false,
+     "starred_at": "2026-05-30T11:04:15Z"
+    },
+    {
+     "repo": "harry0703/MoneyPrinterTurbo",
+     "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+     "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+     "stars": 147790,
+     "language": "Python",
+     "license": "MIT",
+     "topics": [
+      "python",
+      "tiktok",
+      "ai-video-generator",
+      "content-creation",
+      "ffmpeg",
+      "instagram-reels",
+      "llm",
+      "short-video"
+     ],
+     "last_push": "2026-12-03T23:10:06Z",
+     "archived": false,
+     "starred_at": "2026-05-30T11:03:38Z"
+    }
+   ]
+  },
+  "local_ai": {
+   "found": true,
+   "name": "Local ai",
+   "url": "https://github.com/stars/andcrepoli97/lists/local-ai",
+   "count": 6,
+   "repos": [
+    {
+     "repo": "Tencent/BrowserSkill",
+     "url": "https://github.com/Tencent/BrowserSkill",
+     "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
+     "stars": 10945,
+     "language": "TypeScript",
+     "license": "MIT",
+     "topics": [
+      "agent",
+      "dsh-plugin",
+      "browser-use"
+     ],
+     "last_push": "2026-12-05T08:50:11Z",
+     "archived": false,
+     "starred_at": "2026-09-16T16:42:20Z"
+    },
+    {
+     "repo": "karpathy/autoresearch",
+     "url": "https://github.com/karpathy/autoresearch",
+     "description": "AI agents running research on single-GPU nanochat training automatically",
+     "stars": 101480,
+     "language": "Python",
+     "license": null,
+     "topics": [],
+     "last_push": "2026-03-26T00:07:37Z",
+     "archived": false,
+     "starred_at": "2026-07-20T20:24:41Z"
+    },
+    {
+     "repo": "JustVugg/colibri",
+     "url": "https://github.com/JustVugg/colibri",
+     "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
+     "stars": 55020,
+     "language": "C",
+     "license": "Apache-2.0",
+     "topics": [],
+     "last_push": "2026-12-03T12:21:17Z",
+     "archived": false,
+     "starred_at": "2026-07-11T19:33:14Z"
+    },
+    {
+     "repo": "TencentCloud/TencentDB-Agent-Memory",
+     "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
+     "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
+     "stars": 31366,
+     "language": "TypeScript",
+     "license": "NOASSERTION",
+     "topics": [
+      "agent",
+      "llm",
+      "memory",
+      "openclaw-plugin",
+      "ai-agent",
+      "embedding",
+      "local-first",
+      "long-term-memory"
+     ],
+     "last_push": "2026-12-06T02:11:53Z",
+     "archived": false,
+     "starred_at": "2026-07-09T13:22:50Z"
+    },
+    {
+     "repo": "huggingface/speech-to-speech",
+     "url": "https://github.com/huggingface/speech-to-speech",
+     "description": "Build voice agents with open-source models",
+     "stars": 13969,
+     "language": "Python",
+     "license": "Apache-2.0",
+     "topics": [
+      "ai",
+      "assistant",
+      "language-model",
+      "machine-learning",
+      "python",
+      "speech",
+      "speech-synthesis",
+      "speech-to-text"
+     ],
+     "last_push": "2026-12-05T07:12:35Z",
+     "archived": false,
+     "starred_at": "2026-07-09T00:21:16Z"
+    },
+    {
+     "repo": "raketenkater/ggrun",
+     "url": "https://github.com/raketenkater/ggrun",
+     "description": "llama.cpp/ik_llama.cpp launcher: loads big MoE models across mismatched multi-GPU rigs by exact VRAM math.",
+     "stars": 286,
+     "language": "Go",
+     "license": "MIT",
+     "topics": [
+      "cuda",
+      "gguf",
+      "llama-cpp",
+      "llm",
+      "metal",
+      "moe",
+      "multi-gpu",
+      "golang"
+     ],
+     "last_push": "2026-12-01T09:26:50Z",
+     "archived": false,
+     "starred_at": "2026-07-06T22:03:25Z"
+    }
+   ]
+  },
+  "interesting": {
+   "found": true,
+   "name": "Interesting",
+   "url": "https://github.com/stars/andcrepoli97/lists/interesting",
+   "count": 19,
+   "repos": [
+    {
+     "repo": "vasturiano/3d-force-graph",
+     "url": "https://github.com/vasturiano/3d-force-graph",
+     "description": "3D force-directed graph component using ThreeJS/WebGL",
+     "stars": 6630,
+     "language": "HTML",
+     "license": "MIT",
+     "topics": [
+      "3d-force-graph",
+      "threejs",
+      "webgl",
+      "data-visualization",
+      "3d",
+      "d3js",
+      "force-directed-graphs"
+     ],
+     "last_push": "2026-11-27T11:14:54Z",
+     "archived": false,
+     "starred_at": "2026-07-20T20:03:10Z"
+    },
+    {
+     "repo": "harvard-edge/cs249r_book",
+     "url": "https://github.com/harvard-edge/cs249r_book",
+     "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
+     "stars": 30399,
+     "language": "Python",
+     "license": "NOASSERTION",
+     "topics": [
+      "artificial-intelligence",
+      "cloud-ml",
+      "computer-systems",
+      "courseware",
+      "deep-learning",
+      "edge-machine-learning",
+      "embedded-ml",
+      "machine-learning"
+     ],
+     "last_push": "2026-12-06T12:22:26Z",
+     "archived": false,
+     "starred_at": "2026-07-10T06:32:44Z"
+    },
+    {
+     "repo": "RecursiveMAS/RecursiveMAS",
+     "url": "https://github.com/RecursiveMAS/RecursiveMAS",
+     "description": "[NeurIPS 2026] Recursive Multi-Agent Systems",
+     "stars": 994,
+     "language": "Python",
+     "license": "MIT",
+     "topics": [
+      "agent-collaboration",
+      "multi-agent-systems",
+      "recursive-algorithm",
+      "reasoning-agent",
+      "scaling-algorithms",
+      "latent-collaboration"
+     ],
+     "last_push": "2026-09-28T19:36:35Z",
+     "archived": false,
+     "starred_at": "2026-07-09T00:20:48Z"
+    },
+    {
+     "repo": "gurucomputing/headscale-ui",
+     "url": "https://github.com/gurucomputing/headscale-ui",
+     "description": "A web frontend for the headscale Tailscale-compatible coordination server",
+     "stars": 2749,
+     "language": "Svelte",
+     "license": "BSD-3-Clause",
+     "topics": [
+      "sveltekit",
+      "tailwindcss",
+      "vpn-service",
+      "web-frontend"
+     ],
+     "last_push": "2026-03-16T19:37:30Z",
+     "archived": false,
+     "starred_at": "2026-06-26T07:20:37Z"
+    },
+    {
+     "repo": "browser-use/browsercode",
+     "url": "https://github.com/browser-use/browsercode",
+     "description": "The browser-native agent framework",
+     "stars": 804,
+     "language": "TypeScript",
+     "license": "MIT",
+     "topics": [],
+     "last_push": "2026-12-04T00:43:43Z",
+     "archived": false,
+     "starred_at": "2026-06-20T11:40:20Z"
+    },
+    {
+     "repo": "ahmeabd/italia-corpus",
+     "url": "https://github.com/ahmeabd/italia-corpus",
+     "description": "A continuously updated, machine-readable corpus of Italian legislation. Clean structure, versioned updates, and ready-to-use data for parsing, search, and analysis.",
+     "stars": 469,
+     "language": null,
+     "license": "MIT",
+     "topics": [
+      "italian",
+      "legal",
+      "open-source"
+     ],
+     "last_push": "2026-07-18T11:10:35Z",
+     "archived": false,
+     "starred_at": "2026-06-17T20:23:25Z"
+    },
+    {
+     "repo": "nmikati3/quantscript-private-chat",
+     "url": "https://github.com/nmikati3/quantscript-private-chat",
+     "description": "A free, local, private, and open-source alternative to ChatGPT. No config needed.",
+     "stars": 3,
+     "language": "Python",
+     "license": "Apache-2.0",
+     "topics": [
+      "huggingface",
+      "llm",
+      "privacy",
+      "tauri",
+      "chatgpt",
+      "gpt",
+      "llamacpp",
+      "localai"
+     ],
+     "last_push": "2026-12-06T05:37:53Z",
+     "archived": false,
+     "starred_at": "2026-06-17T20:20:23Z"
+    },
+    {
+     "repo": "mostlygeek/llama-swap",
+     "url": "https://github.com/mostlygeek/llama-swap",
+     "description": "Reliable model swapping for any local AI server. Chosen by thousands of users.  Batteries included. If we don't have it, you probably don't need it.",
+     "stars": 6405,
+     "language": "Go",
+     "license": "MIT",
+     "topics": [
+      "golang",
+      "llama",
+      "localllama",
+      "localllm",
+      "ai",
+      "llm"
+     ],
+     "last_push": "2026-12-05T17:03:55Z",
+     "archived": false,
+     "starred_at": "2026-06-16T05:49:37Z"
+    },
+    {
+     "repo": "strukto-ai/mirage",
+     "url": "https://github.com/strukto-ai/mirage",
+     "description": "The World's First Virtual Terminal for AI Agents",
+     "stars": 4001,
+     "language": "TypeScript",
+     "license": "Apache-2.0",
+     "topics": [
+      "agent-sandbox",
+      "agent-tools",
+      "ai-agents",
+      "bash",
+      "claude-code",
+      "fuse",
+      "llm-agents",
+      "openai-agents"
+     ],
+     "last_push": "2026-12-06T08:50:19Z",
+     "archived": false,
+     "starred_at": "2026-06-06T17:21:59Z"
+    },
+    {
+     "repo": "tinyhumansai/openhuman",
+     "url": "https://github.com/tinyhumansai/openhuman",
+     "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+     "stars": 43042,
+     "language": "Rust",
+     "license": "GPL-3.0",
+     "topics": [
+      "ai-agents",
+      "llm",
+      "local-first",
+      "rust",
+      "agent-orchestration",
+      "ai-assistant",
+      "desktop",
+      "mcp"
+     ],
+     "last_push": "2026-12-01T10:23:14Z",
+     "archived": false,
+     "starred_at": "2026-06-01T14:42:55Z"
+    },
+    {
+     "repo": "LearningCircuit/local-deep-research",
+     "url": "https://github.com/LearningCircuit/local-deep-research",
+     "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
+     "stars": 9746,
+     "language": "Python",
+     "license": "MIT",
+     "topics": [
+      "academia",
+      "arxiv",
+      "brave",
+      "deep-research",
+      "local",
+      "local-llm",
+      "mistral",
+      "pubmed"
+     ],
+     "last_push": "2026-12-06T11:18:08Z",
+     "archived": false,
+     "starred_at": "2026-05-30T11:05:54Z"
+    },
+    {
+     "repo": "aikitoria/open-gpu-kernel-modules",
+     "url": "https://github.com/aikitoria/open-gpu-kernel-modules",
+     "description": "Unlock P2P comms between consumer NVIDIA GPUs",
+     "stars": 781,
+     "language": "C",
+     "license": "NOASSERTION",
+     "topics": [],
+     "last_push": "2026-12-05T18:34:44Z",
+     "archived": false,
+     "starred_at": "2026-05-25T16:04:01Z"
+    },
+    {
+     "repo": "dcostenco/prism-coder",
+     "url": "https://github.com/dcostenco/prism-coder",
+     "description": "Persistent session memory for AI coding agents — local-first, with on-device inference, associative recall, and drift detection. Works with Claude Code, Cursor, and Codex.",
+     "stars": 156,
+     "language": "TypeScript",
+     "license": "Apache-2.0",
+     "topics": [
+      "agent-memory",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "typescript",
+      "ai-agent",
+      "semantic-search",
+      "local-first"
+     ],
+     "last_push": "2026-12-03T12:12:13Z",
+     "archived": false,
+     "starred_at": "2026-05-21T18:19:21Z"
+    },
+    {
+     "repo": "Nexa1nc/NexaQuant",
+     "url": "https://github.com/Nexa1nc/NexaQuant",
+     "description": null,
+     "stars": 21,
+     "language": "C++",
+     "license": "NOASSERTION",
+     "topics": [],
+     "last_push": "2026-06-01T18:23:02Z",
+     "archived": false,
+     "starred_at": "2026-05-20T16:02:25Z"
+    },
+    {
+     "repo": "ryoiki-tokuiten/Deepthink",
+     "url": "https://github.com/ryoiki-tokuiten/Deepthink",
+     "description": "Using LLMs for iteratively exploring the solution search space at scale.",
+     "stars": 807,
+     "language": "TypeScript",
+     "license": "MIT",
+     "topics": [],
+     "last_push": "2026-11-10T22:47:24Z",
+     "archived": false,
+     "starred_at": "2026-05-15T21:21:32Z"
+    },
+    {
+     "repo": "heyhuynhgiabuu/openpi",
+     "url": "https://github.com/heyhuynhgiabuu/openpi",
+     "description": "OpenPi is a desktop workbench for the Pi coding agent.",
+     "stars": 225,
+     "language": "TypeScript",
+     "license": "MIT",
+     "topics": [],
+     "last_push": "2026-11-01T14:41:22Z",
+     "archived": false,
+     "starred_at": "2026-05-14T19:43:13Z"
+    },
+    {
+     "repo": "Anbeeld/beellama.cpp",
+     "url": "https://github.com/Anbeeld/beellama.cpp",
+     "description": "KVarN, KV cache precision tail, low-bit quants in llama.cpp for longer context of better precision in the same VRAM",
+     "stars": 1212,
+     "language": "C++",
+     "license": "MIT",
+     "topics": [
+      "ggml",
+      "kv-cache",
+      "llama-cpp",
+      "llm-inference",
+      "quantization",
+      "inference",
+      "llm",
+      "llm-serving"
+     ],
+     "last_push": "2026-12-05T22:03:26Z",
+     "archived": false,
+     "starred_at": "2026-05-09T17:29:19Z"
+    },
+    {
+     "repo": "mvanhorn/last30days-skill",
+     "url": "https://github.com/mvanhorn/last30days-skill",
+     "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+     "stars": 81250,
+     "language": "Python",
+     "license": "MIT",
+     "topics": [
+      "reddit",
+      "twitter",
+      "polymarket",
+      "youtube",
+      "instagram",
+      "tiktok",
+      "agent-skills",
+      "artificial-intelligence"
+     ],
+     "last_push": "2026-12-06T06:27:40Z",
+     "archived": false,
+     "starred_at": "2026-04-11T12:13:17Z"
+    },
+    {
+     "repo": "public-apis/public-apis",
+     "url": "https://github.com/public-apis/public-apis",
+     "description": "A collective list of free APIs",
+     "stars": 503221,
+     "language": "Python",
+     "license": "MIT",
+     "topics": [
+      "api",
+      "public-apis",
+      "free",
+      "apis",
+      "list",
+      "development",
+      "software",
+      "public"
+     ],
+     "last_push": "2026-12-05T18:29:59Z",
+     "archived": false,
+     "starred_at": "2025-12-22T04:09:09Z"
+    }
+   ]
+  }
+ }
+}
