@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-10T14:10:08+00:00",
+ "generated_at": "2026-12-10T15:10:07+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -12,7 +12,7 @@
      "repo": "xikhar/pixelcore",
      "url": "https://github.com/xikhar/pixelcore",
      "description": "An Agent Skill for making pixel art games and animations",
-     "stars": 2359,
+     "stars": 2364,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -24,7 +24,7 @@
      "repo": "xikhar/papercraft",
      "url": "https://github.com/xikhar/papercraft",
      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-     "stars": 4218,
+     "stars": 4231,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 148674,
+     "stars": 148680,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -101,7 +101,7 @@
      "repo": "Tencent/BrowserSkill",
      "url": "https://github.com/Tencent/BrowserSkill",
      "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
-     "stars": 11034,
+     "stars": 11035,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [
@@ -117,7 +117,7 @@
      "repo": "karpathy/autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "description": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 101872,
+     "stars": 101877,
      "language": "Python",
      "license": null,
      "topics": [],
@@ -129,7 +129,7 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 55731,
+     "stars": 55734,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
@@ -154,7 +154,7 @@
       "local-first",
       "long-term-memory"
      ],
-     "last_push": "2026-12-10T13:00:56Z",
+     "last_push": "2026-12-10T14:10:44Z",
      "archived": false,
      "starred_at": "2026-07-09T13:22:50Z"
     },
@@ -175,7 +175,7 @@
       "speech-synthesis",
       "speech-to-text"
      ],
-     "last_push": "2026-12-09T14:17:43Z",
+     "last_push": "2026-12-10T14:14:31Z",
      "archived": false,
      "starred_at": "2026-07-09T00:21:16Z"
     },
@@ -232,7 +232,7 @@
      "repo": "harvard-edge/cs249r_book",
      "url": "https://github.com/harvard-edge/cs249r_book",
      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-     "stars": 30438,
+     "stars": 30439,
      "language": "Python",
      "license": "NOASSERTION",
      "topics": [
@@ -245,7 +245,7 @@
       "embedded-ml",
       "machine-learning"
      ],
-     "last_push": "2026-12-10T13:54:46Z",
+     "last_push": "2026-12-10T14:55:23Z",
      "archived": false,
      "starred_at": "2026-07-10T06:32:44Z"
     },
@@ -289,7 +289,7 @@
      "repo": "browser-use/browsercode",
      "url": "https://github.com/browser-use/browsercode",
      "description": "The browser-native agent framework",
-     "stars": 805,
+     "stars": 804,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [],
@@ -357,7 +357,7 @@
      "repo": "strukto-ai/mirage",
      "url": "https://github.com/strukto-ai/mirage",
      "description": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
-     "stars": 4033,
+     "stars": 4034,
      "language": "TypeScript",
      "license": "Apache-2.0",
      "topics": [
@@ -378,7 +378,7 @@
      "repo": "tinyhumansai/openhuman",
      "url": "https://github.com/tinyhumansai/openhuman",
      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
-     "stars": 43115,
+     "stars": 43117,
      "language": "Rust",
      "license": "GPL-3.0",
      "topics": [
@@ -399,7 +399,7 @@
      "repo": "LearningCircuit/local-deep-research",
      "url": "https://github.com/LearningCircuit/local-deep-research",
      "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
-     "stars": 9770,
+     "stars": 9771,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -481,7 +481,7 @@
      "language": "TypeScript",
      "license": "MIT",
      "topics": [],
-     "last_push": "2026-12-10T14:05:11Z",
+     "last_push": "2026-12-10T14:52:13Z",
      "archived": false,
      "starred_at": "2026-05-14T19:43:13Z"
     },
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 83081,
+     "stars": 83093,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -523,7 +523,7 @@
       "agent-skills",
       "artificial-intelligence"
      ],
-     "last_push": "2026-12-10T06:36:18Z",
+     "last_push": "2026-12-10T15:10:02Z",
      "archived": false,
      "starred_at": "2026-04-11T12:13:17Z"
     },
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 504110,
+     "stars": 504120,
      "language": "Python",
      "license": "MIT",
      "topics": [
