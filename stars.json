@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-11T14:10:07+00:00",
+ "generated_at": "2026-12-11T15:10:07+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -12,7 +12,7 @@
      "repo": "xikhar/pixelcore",
      "url": "https://github.com/xikhar/pixelcore",
      "description": "An Agent Skill for making pixel art games and animations",
-     "stars": 2520,
+     "stars": 2536,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -24,7 +24,7 @@
      "repo": "xikhar/papercraft",
      "url": "https://github.com/xikhar/papercraft",
      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-     "stars": 4398,
+     "stars": 4405,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 148791,
+     "stars": 148799,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -117,7 +117,7 @@
      "repo": "karpathy/autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "description": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 101946,
+     "stars": 101947,
      "language": "Python",
      "license": null,
      "topics": [],
@@ -129,7 +129,7 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 55846,
+     "stars": 55851,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
@@ -141,7 +141,7 @@
      "repo": "TencentCloud/TencentDB-Agent-Memory",
      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
      "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
-     "stars": 31457,
+     "stars": 31456,
      "language": "TypeScript",
      "license": "NOASSERTION",
      "topics": [
@@ -154,7 +154,7 @@
       "local-first",
       "long-term-memory"
      ],
-     "last_push": "2026-12-11T09:18:31Z",
+     "last_push": "2026-12-11T14:10:44Z",
      "archived": false,
      "starred_at": "2026-07-09T13:22:50Z"
     },
@@ -196,7 +196,7 @@
       "multi-gpu",
       "golang"
      ],
-     "last_push": "2026-12-11T14:08:16Z",
+     "last_push": "2026-12-11T15:04:33Z",
      "archived": false,
      "starred_at": "2026-07-06T22:03:25Z"
     }
@@ -232,7 +232,7 @@
      "repo": "harvard-edge/cs249r_book",
      "url": "https://github.com/harvard-edge/cs249r_book",
      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-     "stars": 30449,
+     "stars": 30448,
      "language": "Python",
      "license": "NOASSERTION",
      "topics": [
@@ -338,7 +338,7 @@
      "repo": "mostlygeek/llama-swap",
      "url": "https://github.com/mostlygeek/llama-swap",
      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users.  Batteries included. If we don't have it, you probably don't need it.",
-     "stars": 6452,
+     "stars": 6453,
      "language": "Go",
      "license": "MIT",
      "topics": [
@@ -349,7 +349,7 @@
       "ai",
       "llm"
      ],
-     "last_push": "2026-12-11T08:33:03Z",
+     "last_push": "2026-12-11T14:42:56Z",
      "archived": false,
      "starred_at": "2026-06-16T05:49:37Z"
     },
@@ -378,7 +378,7 @@
      "repo": "tinyhumansai/openhuman",
      "url": "https://github.com/tinyhumansai/openhuman",
      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
-     "stars": 43132,
+     "stars": 43134,
      "language": "Rust",
      "license": "GPL-3.0",
      "topics": [
@@ -481,7 +481,7 @@
      "language": "TypeScript",
      "license": "MIT",
      "topics": [],
-     "last_push": "2026-12-11T13:59:31Z",
+     "last_push": "2026-12-11T15:06:28Z",
      "archived": false,
      "starred_at": "2026-05-14T19:43:13Z"
     },
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 83436,
+     "stars": 83452,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -523,7 +523,7 @@
       "agent-skills",
       "artificial-intelligence"
      ],
-     "last_push": "2026-12-11T06:36:00Z",
+     "last_push": "2026-12-11T14:41:32Z",
      "archived": false,
      "starred_at": "2026-04-11T12:13:17Z"
     },
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 504285,
+     "stars": 504296,
      "language": "Python",
      "license": "MIT",
      "topics": [
