@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-11T21:10:08+00:00",
+ "generated_at": "2026-12-11T22:10:08+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -12,7 +12,7 @@
      "repo": "xikhar/pixelcore",
      "url": "https://github.com/xikhar/pixelcore",
      "description": "An Agent Skill for making pixel art games and animations",
-     "stars": 2563,
+     "stars": 2569,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 148819,
+     "stars": 148820,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -117,7 +117,7 @@
      "repo": "karpathy/autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "description": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 101973,
+     "stars": 101996,
      "language": "Python",
      "license": null,
      "topics": [],
@@ -129,7 +129,7 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 55886,
+     "stars": 55897,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
@@ -349,7 +349,7 @@
       "ai",
       "llm"
      ],
-     "last_push": "2026-12-11T14:42:56Z",
+     "last_push": "2026-12-11T21:38:45Z",
      "archived": false,
      "starred_at": "2026-06-16T05:49:37Z"
     },
@@ -391,7 +391,7 @@
       "desktop",
       "mcp"
      ],
-     "last_push": "2026-12-11T21:01:34Z",
+     "last_push": "2026-12-11T21:49:23Z",
      "archived": false,
      "starred_at": "2026-06-01T14:42:55Z"
     },
@@ -412,7 +412,7 @@
       "mistral",
       "pubmed"
      ],
-     "last_push": "2026-12-11T20:10:40Z",
+     "last_push": "2026-12-11T22:06:33Z",
      "archived": false,
      "starred_at": "2026-05-30T11:05:54Z"
     },
@@ -420,7 +420,7 @@
      "repo": "aikitoria/open-gpu-kernel-modules",
      "url": "https://github.com/aikitoria/open-gpu-kernel-modules",
      "description": "Unlock P2P comms between consumer NVIDIA GPUs",
-     "stars": 790,
+     "stars": 791,
      "language": "C",
      "license": "NOASSERTION",
      "topics": [],
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 83529,
+     "stars": 83533,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -523,7 +523,7 @@
       "agent-skills",
       "artificial-intelligence"
      ],
-     "last_push": "2026-12-11T14:41:32Z",
+     "last_push": "2026-12-11T22:08:24Z",
      "archived": false,
      "starred_at": "2026-04-11T12:13:17Z"
     },
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 504329,
+     "stars": 504332,
      "language": "Python",
      "license": "MIT",
      "topics": [
