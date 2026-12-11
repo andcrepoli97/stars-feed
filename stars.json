@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-11T11:10:08+00:00",
+ "generated_at": "2026-12-11T12:10:08+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -12,7 +12,7 @@
      "repo": "xikhar/pixelcore",
      "url": "https://github.com/xikhar/pixelcore",
      "description": "An Agent Skill for making pixel art games and animations",
-     "stars": 2489,
+     "stars": 2494,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -24,7 +24,7 @@
      "repo": "xikhar/papercraft",
      "url": "https://github.com/xikhar/papercraft",
      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-     "stars": 4385,
+     "stars": 4389,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -36,7 +36,7 @@
      "repo": "yikart/AiToEarn",
      "url": "https://github.com/yikart/AiToEarn",
      "description": "Let's use AI to Earn!",
-     "stars": 29235,
+     "stars": 29238,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [
@@ -57,7 +57,7 @@
      "repo": "HKUDS/ViMax",
      "url": "https://github.com/HKUDS/ViMax",
      "description": "\"ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)\"",
-     "stars": 13419,
+     "stars": 13420,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 148772,
+     "stars": 148777,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -117,7 +117,7 @@
      "repo": "karpathy/autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "description": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 101937,
+     "stars": 101938,
      "language": "Python",
      "license": null,
      "topics": [],
@@ -129,11 +129,11 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 55837,
+     "stars": 55839,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
-     "last_push": "2026-12-11T09:31:47Z",
+     "last_push": "2026-12-11T11:40:27Z",
      "archived": false,
      "starred_at": "2026-07-11T19:33:14Z"
     },
@@ -141,7 +141,7 @@
      "repo": "TencentCloud/TencentDB-Agent-Memory",
      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
      "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
-     "stars": 31457,
+     "stars": 31456,
      "language": "TypeScript",
      "license": "NOASSERTION",
      "topics": [
@@ -162,7 +162,7 @@
      "repo": "huggingface/speech-to-speech",
      "url": "https://github.com/huggingface/speech-to-speech",
      "description": "Build voice agents with open-source models",
-     "stars": 13989,
+     "stars": 13990,
      "language": "Python",
      "license": "Apache-2.0",
      "topics": [
@@ -370,7 +370,7 @@
       "llm-agents",
       "openai-agents"
      ],
-     "last_push": "2026-12-11T09:42:12Z",
+     "last_push": "2026-12-11T11:15:42Z",
      "archived": false,
      "starred_at": "2026-06-06T17:21:59Z"
     },
@@ -378,7 +378,7 @@
      "repo": "tinyhumansai/openhuman",
      "url": "https://github.com/tinyhumansai/openhuman",
      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
-     "stars": 43130,
+     "stars": 43132,
      "language": "Rust",
      "license": "GPL-3.0",
      "topics": [
@@ -391,7 +391,7 @@
       "desktop",
       "mcp"
      ],
-     "last_push": "2026-12-11T08:50:27Z",
+     "last_push": "2026-12-11T12:09:33Z",
      "archived": false,
      "starred_at": "2026-06-01T14:42:55Z"
     },
@@ -420,7 +420,7 @@
      "repo": "aikitoria/open-gpu-kernel-modules",
      "url": "https://github.com/aikitoria/open-gpu-kernel-modules",
      "description": "Unlock P2P comms between consumer NVIDIA GPUs",
-     "stars": 789,
+     "stars": 790,
      "language": "C",
      "license": "NOASSERTION",
      "topics": [],
@@ -481,7 +481,7 @@
      "language": "TypeScript",
      "license": "MIT",
      "topics": [],
-     "last_push": "2026-12-11T11:00:11Z",
+     "last_push": "2026-12-11T11:46:06Z",
      "archived": false,
      "starred_at": "2026-05-14T19:43:13Z"
     },
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 83390,
+     "stars": 83407,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 504266,
+     "stars": 504272,
      "language": "Python",
      "license": "MIT",
      "topics": [
