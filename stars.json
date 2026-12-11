@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-10T23:10:09+00:00",
+ "generated_at": "2026-12-11T00:10:08+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -12,7 +12,7 @@
      "repo": "xikhar/pixelcore",
      "url": "https://github.com/xikhar/pixelcore",
      "description": "An Agent Skill for making pixel art games and animations",
-     "stars": 2388,
+     "stars": 2389,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -24,7 +24,7 @@
      "repo": "xikhar/papercraft",
      "url": "https://github.com/xikhar/papercraft",
      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-     "stars": 4278,
+     "stars": 4283,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 148716,
+     "stars": 148718,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -117,7 +117,7 @@
      "repo": "karpathy/autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "description": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 101899,
+     "stars": 101901,
      "language": "Python",
      "license": null,
      "topics": [],
@@ -129,7 +129,7 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 55787,
+     "stars": 55793,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
@@ -233,7 +233,7 @@
      "url": "https://github.com/harvard-edge/cs249r_book",
      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
      "stars": 30442,
-     "language": "Python",
+     "language": null,
      "license": "NOASSERTION",
      "topics": [
       "artificial-intelligence",
@@ -245,7 +245,7 @@
       "embedded-ml",
       "machine-learning"
      ],
-     "last_push": "2026-12-10T22:57:08Z",
+     "last_push": "2026-12-10T23:25:35Z",
      "archived": false,
      "starred_at": "2026-07-10T06:32:44Z"
     },
@@ -338,7 +338,7 @@
      "repo": "mostlygeek/llama-swap",
      "url": "https://github.com/mostlygeek/llama-swap",
      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users.  Batteries included. If we don't have it, you probably don't need it.",
-     "stars": 6447,
+     "stars": 6448,
      "language": "Go",
      "license": "MIT",
      "topics": [
@@ -391,7 +391,7 @@
       "desktop",
       "mcp"
      ],
-     "last_push": "2026-12-10T18:06:02Z",
+     "last_push": "2026-12-10T23:26:36Z",
      "archived": false,
      "starred_at": "2026-06-01T14:42:55Z"
     },
@@ -399,7 +399,7 @@
      "repo": "LearningCircuit/local-deep-research",
      "url": "https://github.com/LearningCircuit/local-deep-research",
      "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
-     "stars": 9773,
+     "stars": 9774,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -412,7 +412,7 @@
       "mistral",
       "pubmed"
      ],
-     "last_push": "2026-12-10T22:52:05Z",
+     "last_push": "2026-12-11T00:00:22Z",
      "archived": false,
      "starred_at": "2026-05-30T11:05:54Z"
     },
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 83219,
+     "stars": 83228,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 504165,
+     "stars": 504170,
      "language": "Python",
      "license": "MIT",
      "topics": [
