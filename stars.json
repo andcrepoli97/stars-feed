@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-12T21:10:07+00:00",
+ "generated_at": "2026-12-12T22:10:07+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -12,7 +12,7 @@
      "repo": "xikhar/pixelcore",
      "url": "https://github.com/xikhar/pixelcore",
      "description": "An Agent Skill for making pixel art games and animations",
-     "stars": 2686,
+     "stars": 2689,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -36,7 +36,7 @@
      "repo": "yikart/AiToEarn",
      "url": "https://github.com/yikart/AiToEarn",
      "description": "Let's use AI to Earn!",
-     "stars": 29262,
+     "stars": 29263,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 148941,
+     "stars": 148943,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -117,7 +117,7 @@
      "repo": "karpathy/autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "description": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102107,
+     "stars": 102111,
      "language": "Python",
      "license": null,
      "topics": [],
@@ -129,7 +129,7 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 56082,
+     "stars": 56091,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
@@ -301,7 +301,7 @@
      "repo": "ahmeabd/italia-corpus",
      "url": "https://github.com/ahmeabd/italia-corpus",
      "description": "A continuously updated, machine-readable corpus of Italian legislation. Clean structure, versioned updates, and ready-to-use data for parsing, search, and analysis.",
-     "stars": 472,
+     "stars": 473,
      "language": null,
      "license": "MIT",
      "topics": [
@@ -349,7 +349,7 @@
       "ai",
       "llm"
      ],
-     "last_push": "2026-12-12T19:33:02Z",
+     "last_push": "2026-12-12T22:07:09Z",
      "archived": false,
      "starred_at": "2026-06-16T05:49:37Z"
     },
@@ -378,7 +378,7 @@
      "repo": "tinyhumansai/openhuman",
      "url": "https://github.com/tinyhumansai/openhuman",
      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
-     "stars": 43146,
+     "stars": 43145,
      "language": "Rust",
      "license": "GPL-3.0",
      "topics": [
@@ -420,7 +420,7 @@
      "repo": "aikitoria/open-gpu-kernel-modules",
      "url": "https://github.com/aikitoria/open-gpu-kernel-modules",
      "description": "Unlock P2P comms between consumer NVIDIA GPUs",
-     "stars": 791,
+     "stars": 792,
      "language": "C",
      "license": "NOASSERTION",
      "topics": [],
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 83806,
+     "stars": 83822,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 504512,
+     "stars": 504519,
      "language": "Python",
      "license": "MIT",
      "topics": [
