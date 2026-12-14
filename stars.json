@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-14T22:10:06+00:00",
+ "generated_at": "2026-12-14T23:10:07+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -24,7 +24,7 @@
      "repo": "xikhar/papercraft",
      "url": "https://github.com/xikhar/papercraft",
      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-     "stars": 4644,
+     "stars": 4645,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -36,7 +36,7 @@
      "repo": "yikart/AiToEarn",
      "url": "https://github.com/yikart/AiToEarn",
      "description": "Let's use AI to Earn!",
-     "stars": 29315,
+     "stars": 29316,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 149187,
+     "stars": 149191,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -117,7 +117,7 @@
      "repo": "karpathy/autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "description": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102285,
+     "stars": 102288,
      "language": "Python",
      "license": null,
      "topics": [],
@@ -129,7 +129,7 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 56382,
+     "stars": 56383,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
@@ -212,7 +212,7 @@
      "repo": "vasturiano/3d-force-graph",
      "url": "https://github.com/vasturiano/3d-force-graph",
      "description": "3D force-directed graph component using ThreeJS/WebGL",
-     "stars": 6653,
+     "stars": 6654,
      "language": "HTML",
      "license": "MIT",
      "topics": [
@@ -232,7 +232,7 @@
      "repo": "harvard-edge/cs249r_book",
      "url": "https://github.com/harvard-edge/cs249r_book",
      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-     "stars": 30477,
+     "stars": 30479,
      "language": "Python",
      "license": "NOASSERTION",
      "topics": [
@@ -338,7 +338,7 @@
      "repo": "mostlygeek/llama-swap",
      "url": "https://github.com/mostlygeek/llama-swap",
      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users.  Batteries included. If we don't have it, you probably don't need it.",
-     "stars": 6491,
+     "stars": 6492,
      "language": "Go",
      "license": "MIT",
      "topics": [
@@ -370,7 +370,7 @@
       "llm-agents",
       "openai-agents"
      ],
-     "last_push": "2026-12-14T22:06:23Z",
+     "last_push": "2026-12-14T23:06:10Z",
      "archived": false,
      "starred_at": "2026-06-06T17:21:59Z"
     },
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 84446,
+     "stars": 84458,
      "language": "Python",
      "license": "MIT",
      "topics": [
