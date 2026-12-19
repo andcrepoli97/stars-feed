@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-19T05:10:07+00:00",
+ "generated_at": "2026-12-19T06:10:07+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -12,7 +12,7 @@
      "repo": "xikhar/pixelcore",
      "url": "https://github.com/xikhar/pixelcore",
      "description": "An Agent Skill for making pixel art games and animations",
-     "stars": 3223,
+     "stars": 3227,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -36,7 +36,7 @@
      "repo": "yikart/AiToEarn",
      "url": "https://github.com/yikart/AiToEarn",
      "description": "Let's use AI to Earn!",
-     "stars": 30347,
+     "stars": 30358,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [
@@ -57,7 +57,7 @@
      "repo": "HKUDS/ViMax",
      "url": "https://github.com/HKUDS/ViMax",
      "description": "\"ViMax: Agentic Video Generation (Director, Screenwriter, Producer, and Video Generator All-in-One)\"",
-     "stars": 13490,
+     "stars": 13491,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 149727,
+     "stars": 149731,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -117,7 +117,7 @@
      "repo": "karpathy/autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "description": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 102576,
+     "stars": 102577,
      "language": "Python",
      "license": null,
      "topics": [],
@@ -129,7 +129,7 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 57141,
+     "stars": 57143,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
@@ -338,7 +338,7 @@
      "repo": "mostlygeek/llama-swap",
      "url": "https://github.com/mostlygeek/llama-swap",
      "description": "Reliable model swapping for any local AI server. Chosen by thousands of users.  Batteries included. If we don't have it, you probably don't need it.",
-     "stars": 6536,
+     "stars": 6537,
      "language": "Go",
      "license": "MIT",
      "topics": [
@@ -349,7 +349,7 @@
       "ai",
       "llm"
      ],
-     "last_push": "2026-12-18T21:32:28Z",
+     "last_push": "2026-12-19T05:54:01Z",
      "archived": false,
      "starred_at": "2026-06-16T05:49:37Z"
     },
@@ -357,7 +357,7 @@
      "repo": "strukto-ai/mirage",
      "url": "https://github.com/strukto-ai/mirage",
      "description": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
-     "stars": 4058,
+     "stars": 4059,
      "language": "TypeScript",
      "license": "Apache-2.0",
      "topics": [
@@ -370,7 +370,7 @@
       "llm-agents",
       "openai-agents"
      ],
-     "last_push": "2026-12-19T03:03:35Z",
+     "last_push": "2026-12-19T06:07:54Z",
      "archived": false,
      "starred_at": "2026-06-06T17:21:59Z"
     },
@@ -399,7 +399,7 @@
      "repo": "LearningCircuit/local-deep-research",
      "url": "https://github.com/LearningCircuit/local-deep-research",
      "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
-     "stars": 9828,
+     "stars": 9829,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -420,7 +420,7 @@
      "repo": "aikitoria/open-gpu-kernel-modules",
      "url": "https://github.com/aikitoria/open-gpu-kernel-modules",
      "description": "Unlock P2P comms between consumer NVIDIA GPUs",
-     "stars": 798,
+     "stars": 799,
      "language": "C",
      "license": "NOASSERTION",
      "topics": [],
@@ -465,7 +465,7 @@
      "repo": "ryoiki-tokuiten/Deepthink",
      "url": "https://github.com/ryoiki-tokuiten/Deepthink",
      "description": "Using LLMs for iteratively exploring the solution search space at scale.",
-     "stars": 810,
+     "stars": 811,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [],
@@ -481,7 +481,7 @@
      "language": "TypeScript",
      "license": "MIT",
      "topics": [],
-     "last_push": "2026-12-19T05:09:58Z",
+     "last_push": "2026-12-19T05:44:04Z",
      "archived": false,
      "starred_at": "2026-05-14T19:43:13Z"
     },
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 85715,
+     "stars": 85729,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -523,7 +523,7 @@
       "artificial-intelligence",
       "bot"
      ],
-     "last_push": "2026-12-19T03:46:16Z",
+     "last_push": "2026-12-19T05:33:12Z",
      "archived": false,
      "starred_at": "2026-04-11T12:13:17Z"
     },
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 505425,
+     "stars": 505429,
      "language": "Python",
      "license": "MIT",
      "topics": [
