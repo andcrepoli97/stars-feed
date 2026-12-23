@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-22T23:10:06+00:00",
+ "generated_at": "2026-12-23T00:10:06+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -24,7 +24,7 @@
      "repo": "xikhar/papercraft",
      "url": "https://github.com/xikhar/papercraft",
      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-     "stars": 5125,
+     "stars": 5126,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -36,7 +36,7 @@
      "repo": "yikart/AiToEarn",
      "url": "https://github.com/yikart/AiToEarn",
      "description": "Let's use AI to Earn!",
-     "stars": 30900,
+     "stars": 30903,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 150344,
+     "stars": 150347,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -129,7 +129,7 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 57434,
+     "stars": 57438,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
@@ -141,7 +141,7 @@
      "repo": "TencentCloud/TencentDB-Agent-Memory",
      "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
      "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
-     "stars": 31622,
+     "stars": 31623,
      "language": "TypeScript",
      "license": "NOASSERTION",
      "topics": [
@@ -224,7 +224,7 @@
       "d3js",
       "force-directed-graphs"
      ],
-     "last_push": "2026-12-22T16:08:31Z",
+     "last_push": "2026-12-22T23:46:00Z",
      "archived": false,
      "starred_at": "2026-07-20T20:03:10Z"
     },
@@ -245,7 +245,7 @@
       "embedded-ml",
       "machine-learning"
      ],
-     "last_push": "2026-12-22T18:24:02Z",
+     "last_push": "2026-12-22T23:18:28Z",
      "archived": false,
      "starred_at": "2026-07-10T06:32:44Z"
     },
@@ -349,7 +349,7 @@
       "ai",
       "llm"
      ],
-     "last_push": "2026-12-22T22:31:16Z",
+     "last_push": "2026-12-22T23:53:19Z",
      "archived": false,
      "starred_at": "2026-06-16T05:49:37Z"
     },
@@ -370,7 +370,7 @@
       "llm-agents",
       "openai-agents"
      ],
-     "last_push": "2026-12-22T23:09:33Z",
+     "last_push": "2026-12-22T23:49:06Z",
      "archived": false,
      "starred_at": "2026-06-06T17:21:59Z"
     },
@@ -378,7 +378,7 @@
      "repo": "tinyhumansai/openhuman",
      "url": "https://github.com/tinyhumansai/openhuman",
      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
-     "stars": 43286,
+     "stars": 43285,
      "language": "Rust",
      "license": "GPL-3.0",
      "topics": [
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 86800,
+     "stars": 86813,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 505953,
+     "stars": 505960,
      "language": "Python",
      "license": "MIT",
      "topics": [
