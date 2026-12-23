@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-23T18:10:07+00:00",
+ "generated_at": "2026-12-23T19:10:06+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 150502,
+     "stars": 150512,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -129,11 +129,11 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 57506,
+     "stars": 57510,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
-     "last_push": "2026-12-23T18:07:18Z",
+     "last_push": "2026-12-23T18:39:25Z",
      "archived": false,
      "starred_at": "2026-07-11T19:33:14Z"
     },
@@ -162,7 +162,7 @@
      "repo": "huggingface/speech-to-speech",
      "url": "https://github.com/huggingface/speech-to-speech",
      "description": "Build voice agents with open-source models",
-     "stars": 14003,
+     "stars": 14004,
      "language": "Python",
      "license": "Apache-2.0",
      "topics": [
@@ -212,7 +212,7 @@
      "repo": "vasturiano/3d-force-graph",
      "url": "https://github.com/vasturiano/3d-force-graph",
      "description": "3D force-directed graph component using ThreeJS/WebGL",
-     "stars": 6709,
+     "stars": 6710,
      "language": "HTML",
      "license": "MIT",
      "topics": [
@@ -232,7 +232,7 @@
      "repo": "harvard-edge/cs249r_book",
      "url": "https://github.com/harvard-edge/cs249r_book",
      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical AI (Vols I–IV) • Harvard CS249r | https://mlsysbook.ai",
-     "stars": 30603,
+     "stars": 30602,
      "language": "Python",
      "license": "NOASSERTION",
      "topics": [
@@ -245,7 +245,7 @@
       "embedded-ml",
       "machine-learning"
      ],
-     "last_push": "2026-12-23T12:27:42Z",
+     "last_push": "2026-12-23T18:23:59Z",
      "archived": false,
      "starred_at": "2026-07-10T06:32:44Z"
     },
@@ -357,7 +357,7 @@
      "repo": "strukto-ai/mirage",
      "url": "https://github.com/strukto-ai/mirage",
      "description": "A virtual terminal and virtual filesystem for AI agents. Mount S3, Google Drive, Slack, Gmail, GitHub and databases as files and run bash over them, in Python or TypeScript.",
-     "stars": 4071,
+     "stars": 4072,
      "language": "TypeScript",
      "license": "Apache-2.0",
      "topics": [
@@ -481,7 +481,7 @@
      "language": "TypeScript",
      "license": "MIT",
      "topics": [],
-     "last_push": "2026-12-23T17:07:13Z",
+     "last_push": "2026-12-23T19:08:57Z",
      "archived": false,
      "starred_at": "2026-05-14T19:43:13Z"
     },
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 87031,
+     "stars": 87051,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 506057,
+     "stars": 506059,
      "language": "Python",
      "license": "MIT",
      "topics": [
