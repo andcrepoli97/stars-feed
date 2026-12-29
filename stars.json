@@ -1,6 +1,6 @@
 {
  "user": "andcrepoli97",
- "generated_at": "2026-12-29T14:10:06+00:00",
+ "generated_at": "2026-12-29T15:10:06+00:00",
  "lists": {
   "video_generator": {
    "found": true,
@@ -12,7 +12,7 @@
      "repo": "xikhar/pixelcore",
      "url": "https://github.com/xikhar/pixelcore",
      "description": "An Agent Skill for making pixel art games and animations",
-     "stars": 3932,
+     "stars": 3937,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -24,7 +24,7 @@
      "repo": "xikhar/papercraft",
      "url": "https://github.com/xikhar/papercraft",
      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-     "stars": 5439,
+     "stars": 5445,
      "language": "JavaScript",
      "license": "MIT",
      "topics": [],
@@ -36,7 +36,7 @@
      "repo": "yikart/AiToEarn",
      "url": "https://github.com/yikart/AiToEarn",
      "description": "Let's use AI to Earn!",
-     "stars": 31375,
+     "stars": 31377,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [
@@ -72,7 +72,7 @@
      "repo": "harry0703/MoneyPrinterTurbo",
      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
      "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-     "stars": 151283,
+     "stars": 151292,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -101,7 +101,7 @@
      "repo": "Tencent/BrowserSkill",
      "url": "https://github.com/Tencent/BrowserSkill",
      "description": "Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.",
-     "stars": 11280,
+     "stars": 11282,
      "language": "TypeScript",
      "license": "MIT",
      "topics": [
@@ -117,7 +117,7 @@
      "repo": "karpathy/autoresearch",
      "url": "https://github.com/karpathy/autoresearch",
      "description": "AI agents running research on single-GPU nanochat training automatically",
-     "stars": 103246,
+     "stars": 103257,
      "language": "Python",
      "license": null,
      "topics": [],
@@ -129,7 +129,7 @@
      "repo": "JustVugg/colibri",
      "url": "https://github.com/JustVugg/colibri",
      "description": "A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.",
-     "stars": 57932,
+     "stars": 57936,
      "language": "C",
      "license": "Apache-2.0",
      "topics": [],
@@ -154,7 +154,7 @@
       "local-first",
       "long-term-memory"
      ],
-     "last_push": "2026-12-29T02:17:01Z",
+     "last_push": "2026-12-29T14:20:34Z",
      "archived": false,
      "starred_at": "2026-07-09T13:22:50Z"
     },
@@ -212,7 +212,7 @@
      "repo": "vasturiano/3d-force-graph",
      "url": "https://github.com/vasturiano/3d-force-graph",
      "description": "3D force-directed graph component using ThreeJS/WebGL",
-     "stars": 6732,
+     "stars": 6733,
      "language": "HTML",
      "license": "MIT",
      "topics": [
@@ -245,7 +245,7 @@
       "embedded-ml",
       "machine-learning"
      ],
-     "last_push": "2026-12-29T14:00:36Z",
+     "last_push": "2026-12-29T14:19:41Z",
      "archived": false,
      "starred_at": "2026-07-10T06:32:44Z"
     },
@@ -301,7 +301,7 @@
      "repo": "ahmeabd/italia-corpus",
      "url": "https://github.com/ahmeabd/italia-corpus",
      "description": "A continuously updated, machine-readable corpus of Italian legislation. Clean structure, versioned updates, and ready-to-use data for parsing, search, and analysis.",
-     "stars": 476,
+     "stars": 475,
      "language": null,
      "license": "MIT",
      "topics": [
@@ -370,7 +370,7 @@
       "llm-agents",
       "openai-agents"
      ],
-     "last_push": "2026-12-29T13:51:21Z",
+     "last_push": "2026-12-29T14:52:01Z",
      "archived": false,
      "starred_at": "2026-06-06T17:21:59Z"
     },
@@ -378,7 +378,7 @@
      "repo": "tinyhumansai/openhuman",
      "url": "https://github.com/tinyhumansai/openhuman",
      "description": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
-     "stars": 43376,
+     "stars": 43378,
      "language": "Rust",
      "license": "GPL-3.0",
      "topics": [
@@ -399,7 +399,7 @@
      "repo": "LearningCircuit/local-deep-research",
      "url": "https://github.com/LearningCircuit/local-deep-research",
      "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
-     "stars": 9915,
+     "stars": 9916,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -510,7 +510,7 @@
      "repo": "mvanhorn/last30days-skill",
      "url": "https://github.com/mvanhorn/last30days-skill",
      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-     "stars": 88632,
+     "stars": 88645,
      "language": "Python",
      "license": "MIT",
      "topics": [
@@ -523,7 +523,7 @@
       "artificial-intelligence",
       "llms"
      ],
-     "last_push": "2026-12-29T14:08:20Z",
+     "last_push": "2026-12-29T14:29:01Z",
      "archived": false,
      "starred_at": "2026-04-11T12:13:17Z"
     },
@@ -531,7 +531,7 @@
      "repo": "public-apis/public-apis",
      "url": "https://github.com/public-apis/public-apis",
      "description": "A collective list of free APIs",
-     "stars": 507048,
+     "stars": 507066,
      "language": "Python",
      "license": "MIT",
      "topics": [
